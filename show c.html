@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+
+            background-color: #dfd7d7;
+            /* display: flex; */
+            justify-content: center;
+            height: 20rem;
+            align-items: center;
+            height: 100vh;
+            margin: 5rem;
+            font-family: Arial, sans-serif;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .containar {
+
+            width: 100%;
+            max-width: 1340px;
+            margin: auto 15%;
+            background-color: #fff;
+            box-shadow: 1px 1px 1px rgb(228, 225, 225);
+            border: 1px solid rgb(252, 248, 248);
+            justify-content: center;
+          
+         
+
+
+        }
+
+        .d-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header {
+            position: relative;
+             justify-content: center;
+            align-items: center;
+            /* height: 83px;
+            width: 100%; */
+          
+        }
+
+        nav {
+            height: 83px;
+            width: 80%;
+            /* padding: 20px 0px; */
+
+        }
+
+        .brand {
+            color: #021300;
+            font-size: 30px;
+            text-transform: capitalize;
+            margin-left: 8rem;
+            font-weight: 600;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        .brand-name {
+            color: rgb(224, 85, 108);
+            text-transform: uppercase;
+        }
+
+        .navigation-bar ul {
+            margin: 0;
+            padding: 0;
+
+        }
+
+        .navigation-bar ul li {
+            display: inline-block;
+            margin: 20px;
+
+        }
+
+        .navigation-bar ul li :last-child {
+            margin-right: 0px;
+
+        }
+
+        .navigation-bar ul li a {
+            color: #666a81;
+            text-transform: uppercase;
+            font-size: 20px;
+            font-weight: normal;
+            text-transform: capitalize;
+
+        }
+
+        .navigation-bar ul li a :hover {
+            color: rgb(191, 26, 191);
+            border-bottom: 10px solid pink;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 28px;
+            color: hsl(111, 20%, 93%);
+            background-color: pink;
+            border-radius: 5px;
+            font-weight: normal;
+
+        }
+
+        .navigation-bar ul li a .btn :hover {
+            background-color: brown;
+            color: #fff;
+        }
+
+        #home-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 90vh;
+            height: 90vh;
+            max-width: 90%;
+            margin-left: 15rem;
+        }
+
+
+
+        #home-content h1 {
+            font-size: 2rem;
+            text-transform: capitalize;
+            margin-bottom: 20px;
+            font-style: 600;
+            margin-left: 2rem;
+        }
+
+        .essay {
+            color: rgb(192, 11, 11);
+            font-size: 1.5rem;
+        }
+
+        #home-content p {
+            font-weight: 800;
+            font-size: .8rem;
+            line-height: 2rem;
+            width: 730px;
+            color: rgb(126, 113, 113);
+            margin: 30px;
+            text-transform: capitalize;
+
+        }
+
+        .content-left .btn {
+            margin-top: 5px;
+            color: #021300;
+            margin-left: 2rem;
+            border: 2px slid rgb(195, 192, 192);
+            box-shadow: 2px 2px 2px rgb(219, 216, 216);
+        }
+
+        #home-content .content-left .btn :hover {
+            background-color: brown;
+            color: rgb(233, 232, 232);
+
+        }
+
+        .content-right img {
+            width: 500px;
+            height: 500px;
+        }
+    </style>
+</head>
+
+<body>
+ 
+
+        <header>
+               <div class="containar">
+            <nav class="navbar d-flex">
+                <a href="#" class=" brand">Brands<span class="brand-name">Name</span></a>
+                <div class="navigation-bar">
+                    <ul class="link">
+                        <li><a href="#">about</a></li>
+                        <li><a href="#">contect</a></li>
+                        <li><a href="#">servicess</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#" class="btn">rigester</a></li>
+                    </ul>
+
+                </div>
+            </nav>
+</div>
+        </header>
+    
+    <div id="home">
+        <div class="containar">
+            <div id="home-content">
+                <div class="content-left">
+                    <h1>making your busniness great</h1>
+                    <p> <span class="essay">Business Easy </span>Essay on Business for Students and Children in English
+                        October 21, 2024 by Prasanna
+
+                        ESSAY WRITING
+                        Business Essay: The act of making ones living by earning money through the process of buying
+                        and selling different kinds of products is called business. Business is based on the foundation
+                        of profit and loss; thus, the success or failure of a business has a broad spectrum of
+                        variations.
+
+                        The term business also sometimes refers to a ‘company.’ But, business as a generalized term can
+                        refer to the work of a street peddler to the ownership of a multinational company.
+
+                    </p>
+                    <a href="#" class="btn">learn-more</a>
+                </div>
+                <div class="content-right">
+                    <img src="./undraw_remote-worker_0l91 (1).png" alt="">
+
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

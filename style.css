@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+ width: 100%;
+}
+.head{
+       background-color: #222;
+       color: #fff;
+       display: flex;
+       padding: 1rem;
+       justify-content: space-between;
+       align-items: center;
+       gap: 2rem;
+
+}
+.logo img{
+   width: 150px;
+}
+.btn{
+     background-color: rgb(179, 217, 113);
+     width: 200px;
+    
+}
+.download{
+ color: red;
+}
